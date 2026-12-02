@@ -1,0 +1,11 @@
+{
+  "name": "full",
+  "description": "Registry defaults: simulator calibration, task source and shared library on.",
+  "experiments": [
+    "E1",
+    "E3",
+    "E5",
+    "E10"
+  ],
+  "switches": {}
+}

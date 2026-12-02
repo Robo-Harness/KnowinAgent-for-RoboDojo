@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  cpu-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Run CPU test suite
+        run: python -m pytest -q tests
+
+      - name: Validate adapter shell scripts
+        run: |
+          bash -n xpolicylab/KnowinAgent/*.sh xpolicylab/KnowinAgent/services/*.sh
+
+      - name: Smoke-test XPolicyLab export and mock CLI
+        run: |
+          tmp_dir="$(mktemp -d)"
+          python scripts/export_xpolicylab.py "$tmp_dir/xpl"
+          python "$tmp_dir/xpl/policy/KnowinAgent/_paths.py"
+          printf '{"backend":{"kind":"mock"},"perception":{"depth":"none"},"video_stride":0}\n' > "$tmp_dir/mock.json"
+          python -m knowin_agent.cli smoke --config "$tmp_dir/mock.json" --run-dir "$tmp_dir/smoke"
+          rm -rf "$tmp_dir"

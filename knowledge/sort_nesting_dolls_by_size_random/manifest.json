@@ -1,0 +1,36 @@
+{
+  "schema": "knowin_agent-skill/1",
+  "system_version": "1.0.0",
+  "task": "sort_nesting_dolls_by_size_random",
+  "shared_library": {
+    "version": "packaged",
+    "path": "knowin_agent/library/shared",
+    "files": {
+      "README.md": "da4f8fcca3555bd62ca26a29903b943acc9759143fa5c3b3528104f267d61c53",
+      "contact.md": "c3386c8d25ef0b100f6954ab7bf998c0a9cba7dcd8b847c7526c0e793220c1ec",
+      "contact.py": "321813d7ff89c2dd1a35b6554bbbc6945194d97ef1713d741349b29c7db21d6c",
+      "conveyor.md": "04baa9bb5a50aaaf2f73f95ccd547723df669eefd027986d51d1c52b7e6eee31",
+      "conveyor.py": "4dab745179cc077bcc8198b90ecbaa9d2eb824c1663763a16bb66dd330791fba",
+      "geometry.md": "b348879be25671cec468ce9139982680c4909bc10aa7ce3a78aff86c63adb955",
+      "geometry.py": "d5a07a3af808f0e610e7c02d6142fb9c908def6022d490a2e9ca0b311ceaea6f",
+      "guards.md": "8fcdd1b89827003c99759df7f61c19406c765bc3b01c695790128484897591fb",
+      "guards.py": "ca67ae41782b0dc195c2a54c54d81e5c64a3d951d5c2ebdcc2db6a37fc41c384",
+      "held_object.md": "65e792374386bb2147a9cc1e43dd7d76ca57dbed61d96f2d1b32c61028ff24bd",
+      "held_object.py": "c0f4c1e490b19bbd468c6592a7b13504d1c3b422cac2b8501f7bafbeaf924905",
+      "origin.md": "b76e8892d0fcf64ff7ba944c78a2f6935f79e6a3e29ebf04a028557b1e2c209a",
+      "origin.py": "45483b4ceca3db58804b37af945c1d2dcfb2ea710643e406cdf96a79e75391a4",
+      "perception.md": "836bd2d6d5aa5f3e9c43e3444db3bb884439fbcde1005556e7af055608af06f2",
+      "perception.py": "ea9e66067d01c9849eae46a8501c4cbea770ea7a120607de2f1dda5572c7621f",
+      "transfer.md": "ea653bd5bb6ddbc173ff60fd2faf20f83ed5d6e72e41c1397a44540696ac5737",
+      "transfer.py": "abc789173d01be5f747d87da9bd59f4b219a8d6d5d9608b45d108f4f3122f729",
+      "wrist_view.md": "cfba1e7248ecc2cd3433b7adbf0974f77181280ad2efa8cb2a5615b1223f4589",
+      "wrist_view.py": "d11882dea6c9bd0d5606b8edab23b8cd5f2bc2cc1349f47e7e8eccb47797b6ed"
+    },
+    "digest": "37c756568c73f2c7394e752bf497233b97e222f7370c44b2751ab78d1fc7e01b"
+  },
+  "files": {
+    "SKILL.md": "d7e398e35705cb5b8f3adece9754e201eb06fc85d536d105af963b1e7d05a557",
+    "skill.py": "755be472eb4e32397d235beebc0c8430cfe0ddb6ad43af399c1d40eb90c1766a"
+  },
+  "digest": "cc4b23a0454a2c8306093aa9b29200a22425557f8b7aa7ed49a5ac68f69ad65f"
+}

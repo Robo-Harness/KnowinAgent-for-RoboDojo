@@ -1,0 +1,278 @@
+{
+  "schema": "knowin_agent-knowledge-index/2",
+  "system_version": "1.0.0",
+  "task_count": 54,
+  "shared_library_digest": "37c756568c73f2c7394e752bf497233b97e222f7370c44b2751ab78d1fc7e01b",
+  "tasks": {
+    "align_blocks": {
+      "path": "align_blocks",
+      "digest": "c66145442ee3fb3924929ed45decb446b8076e941295de3de9b48d4b3f903bf7",
+      "manifest_sha256": "c504558c442a430dcc8935f26fdc6f9fc07352bd0e7bcb6f8efaee321e5ca3bf"
+    },
+    "arrange_largest_number": {
+      "path": "arrange_largest_number",
+      "digest": "4d251812430c5a2693b043187c4e68c2c63b68c89821bcad55094c7ff3118127",
+      "manifest_sha256": "d68e5ecd0ad04ad98d9adfc737c6695c3567011477494a5539d9d7f26555aa60"
+    },
+    "arrange_largest_number_random": {
+      "path": "arrange_largest_number_random",
+      "digest": "a6321d484c66d7ca5a1cbc9a01cb9e6167c027c23e833d0766949fc7a2cee8dc",
+      "manifest_sha256": "5bee0bf3306ca4b245fd7a941dbd3377dfee340cd82556f0a6ea87b20ce6ca31"
+    },
+    "build_tower": {
+      "path": "build_tower",
+      "digest": "2894009a7dd3c7b42cafb7aa16bc959f41bc922202a7802e605ee1fce1855564",
+      "manifest_sha256": "a219e518defa65a59ecb0364aed114f4e9208f5683cce3d90c1a9941e3b082ae"
+    },
+    "classify_objects": {
+      "path": "classify_objects",
+      "digest": "61ad8ee20c6bb655890feced29d3fc4d37b365ff649dc69ed8ee765cba66b8de",
+      "manifest_sha256": "6849904cad4f16a854c62d70f82144423d89c2283ab2a71ec31b0b77b2a88985"
+    },
+    "classify_objects_by_language": {
+      "path": "classify_objects_by_language",
+      "digest": "c8b01b8fdb8d3a83257d6d4eb5d3776291fbf1ee9fc825b2d260a2af4028bb77",
+      "manifest_sha256": "b9c58a7ff0a5544e7efc1306f571bef4262b0b57fa0d55f19809542d24e63b41"
+    },
+    "cover_blocks": {
+      "path": "cover_blocks",
+      "digest": "d8d45c2242442199b2713c0476a8a93682b81b40519abd8052524fe87090439c",
+      "manifest_sha256": "9bba25de668ca69651abc3e0177554313ac270ca99d04150a574fc34619823a2"
+    },
+    "deposit_coin": {
+      "path": "deposit_coin",
+      "digest": "de999f96513f344d1678faec21bca800a5c91d92a4d09ae6b2b11f926662bdfd",
+      "manifest_sha256": "620b29d9f299ad408dbf35df1d10264943646b9fcbbeb9539688554a6caed3fb"
+    },
+    "fasten_screws": {
+      "path": "fasten_screws",
+      "digest": "1c6f0108fecf99a53cd93d614b2a63e202bf9aade7f13187fb818f7e6fc0007e",
+      "manifest_sha256": "029b104ee83714843f97b0220cfe2a84358b53b63061aa9cf3898616a9572f71"
+    },
+    "fill_egg_holder": {
+      "path": "fill_egg_holder",
+      "digest": "132b6db8306b2bfd45aa4d2d8b502b70c93d6916f45a50e9956473e54697e9c2",
+      "manifest_sha256": "2db0eb9dcdffd3e7f454db3035901f50d71cea8e34c0deb4cecb53ca3693f1fd"
+    },
+    "fill_pen_holder": {
+      "path": "fill_pen_holder",
+      "digest": "138aa9e48862c2fdf47f69370f33f89de51f2d4f08c116763c38bd82bb58ed3c",
+      "manifest_sha256": "5a7837dd29c6511ff09ef12c582a8102fd35324041bfd4310e1c44f2e06800cd"
+    },
+    "fold_clothes": {
+      "path": "fold_clothes",
+      "digest": "f94cc6bae7276ab1ca9bbe48590f7578edb9accd6945f6787de861ea0c90dcbd",
+      "manifest_sha256": "54eb4b5e1e9ae7f5729495650300dbcae9ee0e1cd77a5483d94845c3abdd1e66"
+    },
+    "fold_clothes_random": {
+      "path": "fold_clothes_random",
+      "digest": "63788aa0c9871ed9c6dfcb089ff04ff3b36f041996ed59ecf68ba95ce5fcab8f",
+      "manifest_sha256": "21c2ac17ba24c42178b56e079c4349fb2f88c4d8481c081abf59bc164011b253"
+    },
+    "general_pickup": {
+      "path": "general_pickup",
+      "digest": "7aa66475f8f4a94e276b088704ec16011bf6fc131f138300ddc8c29f5170b784",
+      "manifest_sha256": "5ba86a82214f5894f991f823505508318f195587de38fc53163b4625c301f987"
+    },
+    "hang_mugs": {
+      "path": "hang_mugs",
+      "digest": "97e55bd448007e5f9348e9786764cb2baca8e618f039bba6015f2463f9366715",
+      "manifest_sha256": "63bee7a4b0e09a0a3bc00cccb1ff9e1ac6d08b8e00555ba7c88cdfe8738b37d2"
+    },
+    "hang_mugs_random": {
+      "path": "hang_mugs_random",
+      "digest": "0ddce58a2b4e13d1528851b9f071293e19de6464dccfbd4041bf0d1e1781cfc8",
+      "manifest_sha256": "dc8fe03ef3feb2e352eec20aa1f2809979d6d100e7a0a7ea52340325ebab5d1e"
+    },
+    "imitate_sorting_sequence": {
+      "path": "imitate_sorting_sequence",
+      "digest": "949667e0eb34fc36b4eda31d68889c4c8605250994bb18aec6cbd7136e0ce632",
+      "manifest_sha256": "f647842a2c0f24179c1eb0efc8370492b7358dbd39b35b7b1ee127d9c90a8da1"
+    },
+    "insert_key": {
+      "path": "insert_key",
+      "digest": "ad996d1306348c8d702921dbb3b244280b2a7b116b54e32921ecbebed99fd3f3",
+      "manifest_sha256": "59906513bc75b3c392a222229565765e8f207a5f205e956858e258cf4107e070"
+    },
+    "insert_tubes": {
+      "path": "insert_tubes",
+      "digest": "f48a517332406309e94eb089b1bdaab48de0ccd1ea2d38722ef6aaba3e4da09a",
+      "manifest_sha256": "037bc357fd5d1592ba258eeb484313efa0c248c9dc3bd76ea6c4fbbf7ecd3d0f"
+    },
+    "make_kong": {
+      "path": "make_kong",
+      "digest": "51471949068c1058499686e08b28450c6b34ce61d88f6cd72dc131fd59045a9f",
+      "manifest_sha256": "4a16c20b2c42fb80611fcdf60bd4edb1dc347e5deb80ad4d7ca3ba3b2f06c372"
+    },
+    "make_toast": {
+      "path": "make_toast",
+      "digest": "55e5f3c92700c47dd34497afef9e14d11b62d84c98bd7c479e6efde90b4d5d4d",
+      "manifest_sha256": "11d35d009b4fd0facaa712df1d2d5866384fad026dcf576b3efa0a19b0ed4d5b"
+    },
+    "make_toast_random": {
+      "path": "make_toast_random",
+      "digest": "9072adf0eb5e414e1195f0963ae539e3bac320cc1ef3902ee734d8befc8a6bc1",
+      "manifest_sha256": "893e13ff47e58b41c3bb436d0bf90c418b401a97fb3419361a36d65faa045178"
+    },
+    "match_and_pick_from_conveyor": {
+      "path": "match_and_pick_from_conveyor",
+      "digest": "e0061921846bea88e8e0631ecac7aeb90ed5717f51bdfeacaf49bc382e2cbd1b",
+      "manifest_sha256": "31763edb7820b3ad18b23247f83c230a5f0d279fa5b473056d96839138d73d0d"
+    },
+    "organize_table": {
+      "path": "organize_table",
+      "digest": "b2ef2cc921c4d66d6581afb1357f094abf214d45df8c73dc0fbf0746d4c5cefc",
+      "manifest_sha256": "7c11488ea663964907ca1617b92b830104b40026e7cc69e22bfb3c9276c3c2dd"
+    },
+    "pack_objects_into_box": {
+      "path": "pack_objects_into_box",
+      "digest": "09393f29a66a300b535c799b0b38d34cdbc741c27ba92495378331f19dbc3fb9",
+      "manifest_sha256": "a54c16fa352db215552cb81ba1be2f860990bfb774750600ff5600b4fa8f3ca3"
+    },
+    "pack_objects_into_box_random": {
+      "path": "pack_objects_into_box_random",
+      "digest": "7c990c1a4ba220b4d14ebde5ed63890d09c5efde3e04a423b248f6c2e3ddf73a",
+      "manifest_sha256": "2ce40e18d63119c78dae338a08bdc70854a5370569c57e51618b2125a8194191"
+    },
+    "pick_from_conveyor_by_image": {
+      "path": "pick_from_conveyor_by_image",
+      "digest": "fc448bd5663f62dd3c518f86246bef4ab2f48a60058b4fd00737b7c322b937ef",
+      "manifest_sha256": "da371a41f6c91607c8b4816158c3575ea2dd1dd6e9dc82820476d5df15567964"
+    },
+    "play_Xylophone": {
+      "path": "play_Xylophone",
+      "digest": "6c45d5e4e5f37ab6bc98f7494bf3798cf405753f7558e55bcf7774435c07efc8",
+      "manifest_sha256": "399370e28dd9d8840dad767d2cd040576dbbd7bec343e275e63759bde0928510"
+    },
+    "play_stacking_toy": {
+      "path": "play_stacking_toy",
+      "digest": "52ca7b706569c6d224238347b65be8c6fb484dff6f3f0b44f84828a4d7bdbb5a",
+      "manifest_sha256": "dde71cc00600b25235eaf7ff2144d975e438c0c4911793a1f5dab7c7ffe18458"
+    },
+    "play_tic_tac_toe": {
+      "path": "play_tic_tac_toe",
+      "digest": "3c2753a1473c5fc8da0de06d9dfe9f813c34d86358806703bcdc3073673ea058",
+      "manifest_sha256": "d96ea20b3f368a0dc1031a90f7cd6f818422a0e9037a25d9d066f5af46abd8ba"
+    },
+    "plug_in_charger": {
+      "path": "plug_in_charger",
+      "digest": "6faf1b82ebe64641f522582d533eb84af1004de8fd3c72dfcfff8180ecb13c38",
+      "manifest_sha256": "3a91c3e6319f1b55e9cc6df29c02bf010a5833d58c6f0d4e611cd58edee27f58"
+    },
+    "pour_balls_into_vase": {
+      "path": "pour_balls_into_vase",
+      "digest": "d0d5774d19937ddb20e449058a9a81ef0897829a5a09ef7c2017fda158c7af85",
+      "manifest_sha256": "7b02262c62b1f2a7461e749b6692de31ecd68ccb86a02b141cc7a6dc515a72e5"
+    },
+    "pour_by_language": {
+      "path": "pour_by_language",
+      "digest": "78a357fe5a93fd04a57c12e877022861b9bb096097936919bfa21a2be5ac0062",
+      "manifest_sha256": "655bddeffbb5bd3ef51759e29bf7adb01cede7b89fa301e9ba23a52695ead938"
+    },
+    "pour_liquid_into_cup": {
+      "path": "pour_liquid_into_cup",
+      "digest": "ce8d8544916e32dc92de50e51e4093e746f5499107fa679aff58f0d340488784",
+      "manifest_sha256": "f3723bafd4200492b9f825ad3d678ef79404d5903b022322c753bb0d4bb0394f"
+    },
+    "pour_liquid_into_cup_random": {
+      "path": "pour_liquid_into_cup_random",
+      "digest": "8c1a6b7d78cc2b9e4b621a323b4cbe96b06cbb95cfdfc4e2428385762a376018",
+      "manifest_sha256": "d2f6a6fec53c99c2b8df0415501863de3090fae324d9c59ce5e75e9fd9d94690"
+    },
+    "press_by_number": {
+      "path": "press_by_number",
+      "digest": "682eda04cfc056b803e248eb80220b6f08bc19509cfbff8262290caa82ba877e",
+      "manifest_sha256": "6db5700e7a99428c2044f4b66a3f575cd2093aecf270ba783e23e69133a47971"
+    },
+    "push_T": {
+      "path": "push_T",
+      "digest": "f676d3c42e67d955bb67d732af0a77bbfd576c7a3f49250499f40fbc61a5172a",
+      "manifest_sha256": "b5937d23b15dc460d1ee6562dbc5f9749ea9cb07ddd5f2bc81549140dc5467b9"
+    },
+    "push_T_random": {
+      "path": "push_T_random",
+      "digest": "e87077dd4f79cf4531083006430ca11d6d491b987a2a66bec5ce61fb17af3f63",
+      "manifest_sha256": "03f1c158d0116be57cd3f8b533fc43ad0bf53f7273e773f5d02d6ac66717be63"
+    },
+    "put_bottles_into_dustbin": {
+      "path": "put_bottles_into_dustbin",
+      "digest": "ba52c5b18394dc863de06aea387a32b608eb800c2ab7c05876ae50ece89a86a1",
+      "manifest_sha256": "a00f5e301ef6133956aff1f752e711e8b33d557ca45afc31ebdfe533e81d30fd"
+    },
+    "solve_equation": {
+      "path": "solve_equation",
+      "digest": "ba3a651c1e764fe45acac1535b6c2b1a6ca4985f6d6ff46e0e73e00e08027cf0",
+      "manifest_sha256": "b51421348c529b3ee05fd9bb4ec2161f40fefe14603ac8bfc6fd5a8ec13b2582"
+    },
+    "sort_nesting_dolls_by_size": {
+      "path": "sort_nesting_dolls_by_size",
+      "digest": "02176d858eb2607492c2e951c345887b1fae786002d597dc52472cb3ca8bdc75",
+      "manifest_sha256": "d4e19968c06116024031fd62b18036d72e6cff93036d92d34d7801cd06d08582"
+    },
+    "sort_nesting_dolls_by_size_random": {
+      "path": "sort_nesting_dolls_by_size_random",
+      "digest": "cc4b23a0454a2c8306093aa9b29200a22425557f8b7aa7ed49a5ac68f69ad65f",
+      "manifest_sha256": "21e3ddf0d850c05b5152c1a7620f37fb258e1f0dedfeb8d6d561713bc1365961"
+    },
+    "stack_blocks": {
+      "path": "stack_blocks",
+      "digest": "c1eaefabd895ad0bd46f9dbff7ca001730b7a77a0741f8c6977bb77961f875d1",
+      "manifest_sha256": "1ab2532a0c13ffed20fead0f578b8cc89169c6594b50eb7f54a2e44522e63b62"
+    },
+    "stack_blocks_by_language": {
+      "path": "stack_blocks_by_language",
+      "digest": "5cf81d104448b6474af0b6b222de7211f2e2a9773039ff3a7cfa1cca584cf696",
+      "manifest_sha256": "dc1e61a9a0b4daaf840a2c95fbbf4d0b225915679c469729c3ef58bb93bde312"
+    },
+    "stack_blocks_random": {
+      "path": "stack_blocks_random",
+      "digest": "c93085c6a5cc296936028eba1794c7629a5f724f032f624cf5f6270c0560b62a",
+      "manifest_sha256": "c2742ee31ce1a75c57f71f7db0e6b171496b456cdf6172b3f5a9acafa2570bf7"
+    },
+    "stack_bowls": {
+      "path": "stack_bowls",
+      "digest": "6d3c98fb6f9a3d19f9a9fbec0f918653018caa09bd8d1558a0c01d7ae4b3efd6",
+      "manifest_sha256": "1f48989fcacabbbe53e8703501dcb79a97d582e7b7c7e02a37f197e4e0775deb"
+    },
+    "stack_bowls_random": {
+      "path": "stack_bowls_random",
+      "digest": "11dfc67a0528a5d83d30f84da8902aaa30423ee372fcd93f6fb90d30c4c1d3dd",
+      "manifest_sha256": "df1535893c7a3a33b3fc40cc8fd4a88236e02e4117d3eaba86a2490225a8608d"
+    },
+    "store_laptop_and_headphones": {
+      "path": "store_laptop_and_headphones",
+      "digest": "9bdb593f0819ab136807a6e696dfe6350ba7402b0bc4662d01ec98252506f853",
+      "manifest_sha256": "5e124e14c82c17f7b0f33dbf001ade88272db6ec3eae39fb800827287cae09a2"
+    },
+    "store_laptop_and_headphones_random": {
+      "path": "store_laptop_and_headphones_random",
+      "digest": "6218ecef4bf8d55ae6be5445ae5ec83e8e00cb8330d962fd1f43fad283535cc3",
+      "manifest_sha256": "8f14b7cd205ffefc410c7b48bb98f1ea2a9d12f0aef080d31a7d10c6a5e8621d"
+    },
+    "store_tools_in_toolbox": {
+      "path": "store_tools_in_toolbox",
+      "digest": "d0e068b5d8fecfbefb63cc6cfab01f93864b85cdb195c11e0dfd27f8f7c13ef8",
+      "manifest_sha256": "0fdab3b41253f0dd2abf055399d3a073e5187fcf57e931d4c87fd8396a7928ae"
+    },
+    "swap_T": {
+      "path": "swap_T",
+      "digest": "00b94b338e3ec4d03bb253d2ec2769cdab3cee4b204c8e5effe93f7de1d67059",
+      "manifest_sha256": "23a491c23b0443cfd3b507e4212c0e170032a328ea86ff78b22e9b6d070944ad"
+    },
+    "swap_blocks": {
+      "path": "swap_blocks",
+      "digest": "9c178df53b65bd1394ec52575d6110270fe95608bceb33e8bfb490fd23043346",
+      "manifest_sha256": "5f95b37fd1c2164bf2491a1bbe7cb10fb58672bc71fe0e25fabe711826f46886"
+    },
+    "sweep_blocks": {
+      "path": "sweep_blocks",
+      "digest": "01ee9d7f798d30f97ebfdbcbb7af29aa00121d826df156a653ebf191e25b6e75",
+      "manifest_sha256": "1e3faa5ed7c16d39dbb3b1557fd85fc92137e14dbfc6bc06f8d24749a2a76cc2"
+    },
+    "sweep_blocks_random": {
+      "path": "sweep_blocks_random",
+      "digest": "01740a85ed7c6690fb0ddc2240855eba13d0188f8353bddcaaa86272b15a21b9",
+      "manifest_sha256": "9c0979cbefcdc72722bcdb2af3b72c566bb9d611d6997913c1b46bfccb4a6a13"
+    }
+  }
+}

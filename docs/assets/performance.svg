@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1200" height="490" fill="#ffffff"/>
+<text x="40.0" y="44.0" font-size="16" fill="#1c1c1a" font-weight="650" text-anchor="start" >(a) Overall score on RoboDojo simulation</text>
+<text x="40.0" y="99.0" font-size="14" fill="#1c1c1a" font-weight="680" text-anchor="start" >KnowinAgent-for-RoboDojo</text>
+<rect x="266" y="88" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="88" width="262.8" height="14" rx="7" fill="#8c6b45"/>
+<text x="580.0" y="100.0" font-size="14" fill="#1c1c1a" font-weight="700" text-anchor="start" >87.60</text>
+<text x="40.0" y="143.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >Q0-Preview</text>
+<rect x="266" y="132" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="132" width="222.6" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="144.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >74.20</text>
+<text x="40.0" y="187.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >GO-3 Nano Preview</text>
+<rect x="266" y="176" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="176" width="185.7" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="188.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >61.90</text>
+<text x="40.0" y="231.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >PyRUA-Lean</text>
+<rect x="266" y="220" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="220" width="165.8" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="232.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >55.26</text>
+<text x="40.0" y="275.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >HexaShell-Preview</text>
+<rect x="266" y="264" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="264" width="159.5" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="276.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >53.18</text>
+<text x="40.0" y="319.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >WorldScape-R²SI</text>
+<rect x="266" y="308" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="308" width="139.7" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="320.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >46.58</text>
+<text x="40.0" y="363.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >EmbodiedEvo</text>
+<rect x="266" y="352" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="352" width="135.2" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="364.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >45.08</text>
+<text x="40.0" y="407.0" font-size="14" fill="#3e3d39" font-weight="450" text-anchor="start" >GPT-6-Astra</text>
+<text x="40.0" y="423.0" font-size="11.5" fill="#a3a098" font-weight="400" text-anchor="start" >same base model as ours</text>
+<rect x="266" y="396" width="300" height="14" rx="7" fill="#f2f0eb"/>
+<rect x="266" y="396" width="86.9" height="14" rx="7" fill="#d2cfc8"/>
+<text x="580.0" y="408.0" font-size="14" fill="#74726c" font-weight="450" text-anchor="start" >28.97</text>
+<text x="660.0" y="44.0" font-size="16" fill="#1c1c1a" font-weight="650" text-anchor="start" >(b) Five-dimension profile</text>
+<polygon points="905.0,232.0 933.5,252.7 922.6,286.3 887.4,286.3 876.5,252.7" fill="none" stroke="#e3dfd6" stroke-width="1" stroke-dasharray="2 4"/>
+<polygon points="905.0,202.0 962.1,243.5 940.3,310.5 869.7,310.5 847.9,243.5" fill="none" stroke="#e3dfd6" stroke-width="1" stroke-dasharray="2 4"/>
+<polygon points="905.0,172.0 990.6,234.2 957.9,334.8 852.1,334.8 819.4,234.2" fill="none" stroke="#e3dfd6" stroke-width="1" stroke-dasharray="2 4"/>
+<polygon points="905.0,142.0 1019.1,224.9 975.5,359.1 834.5,359.1 790.9,224.9" fill="none" stroke="#e3dfd6" stroke-width="1" stroke-dasharray="2 4"/>
+<polygon points="905.0,112.0 1047.7,215.6 993.2,383.4 816.8,383.4 762.3,215.6" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<line x1="905" y1="262" x2="905.0" y2="112.0" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="905" y1="262" x2="1047.7" y2="215.6" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="905" y1="262" x2="993.2" y2="383.4" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="905" y1="262" x2="816.8" y2="383.4" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="905" y1="262" x2="762.3" y2="215.6" stroke="#e3dfd6" stroke-width="1"/>
+<polygon points="905.0,166.0 998.2,231.7 966.5,346.7 822.4,375.7 793.4,225.8" fill="#5f7a99" fill-opacity="0.05" stroke="#5f7a99" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="905.0" cy="166.0" r="2.4" fill="#5f7a99"/>
+<circle cx="998.2" cy="231.7" r="2.4" fill="#5f7a99"/>
+<circle cx="966.5" cy="346.7" r="2.4" fill="#5f7a99"/>
+<circle cx="822.4" cy="375.7" r="2.4" fill="#5f7a99"/>
+<circle cx="793.4" cy="225.8" r="2.4" fill="#5f7a99"/>
+<polygon points="905.0,207.3 1017.2,225.5 965.1,344.8 848.1,340.3 817.0,233.4" fill="#7f9c86" fill-opacity="0.05" stroke="#7f9c86" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="905.0" cy="207.3" r="2.4" fill="#7f9c86"/>
+<circle cx="1017.2" cy="225.5" r="2.4" fill="#7f9c86"/>
+<circle cx="965.1" cy="344.8" r="2.4" fill="#7f9c86"/>
+<circle cx="848.1" cy="340.3" r="2.4" fill="#7f9c86"/>
+<circle cx="817.0" cy="233.4" r="2.4" fill="#7f9c86"/>
+<polygon points="905.0,189.6 968.9,241.2 952.9,327.9 844.7,345.0 818.6,233.9" fill="#b08a8f" fill-opacity="0.05" stroke="#b08a8f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="905.0" cy="189.6" r="2.4" fill="#b08a8f"/>
+<circle cx="968.9" cy="241.2" r="2.4" fill="#b08a8f"/>
+<circle cx="952.9" cy="327.9" r="2.4" fill="#b08a8f"/>
+<circle cx="844.7" cy="345.0" r="2.4" fill="#b08a8f"/>
+<circle cx="818.6" cy="233.9" r="2.4" fill="#b08a8f"/>
+<polygon points="905.0,212.0 923.0,256.1 923.9,288.0 867.1,314.2 856.0,246.1" fill="#8e86ad" fill-opacity="0.05" stroke="#8e86ad" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="905.0" cy="212.0" r="2.4" fill="#8e86ad"/>
+<circle cx="923.0" cy="256.1" r="2.4" fill="#8e86ad"/>
+<circle cx="923.9" cy="288.0" r="2.4" fill="#8e86ad"/>
+<circle cx="867.1" cy="314.2" r="2.4" fill="#8e86ad"/>
+<circle cx="856.0" cy="246.1" r="2.4" fill="#8e86ad"/>
+<polygon points="905.0,133.4 1026.8,222.4 980.5,365.9 816.8,383.4 789.1,224.3" fill="#8c6b45" fill-opacity="0.16" stroke="#8c6b45" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="905.0" cy="133.4" r="3.8" fill="#fff" stroke="#8c6b45" stroke-width="2"/>
+<circle cx="1026.8" cy="222.4" r="3.8" fill="#fff" stroke="#8c6b45" stroke-width="2"/>
+<circle cx="980.5" cy="365.9" r="3.8" fill="#fff" stroke="#8c6b45" stroke-width="2"/>
+<circle cx="816.8" cy="383.4" r="3.8" fill="#fff" stroke="#8c6b45" stroke-width="2"/>
+<circle cx="789.1" cy="224.3" r="3.8" fill="#fff" stroke="#8c6b45" stroke-width="2"/>
+<text x="909.0" y="229.0" font-size="10" fill="#a3a098" font-weight="400" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">20</text>
+<text x="909.0" y="199.0" font-size="10" fill="#a3a098" font-weight="400" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">40</text>
+<text x="909.0" y="169.0" font-size="10" fill="#a3a098" font-weight="400" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">60</text>
+<text x="909.0" y="139.0" font-size="10" fill="#a3a098" font-weight="400" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">80</text>
+<text x="909.0" y="109.0" font-size="10" fill="#a3a098" font-weight="400" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">100</text>
+<text x="905.0" y="75.5" font-size="13.5" fill="#1c1c1a" font-weight="620" text-anchor="middle" >Generalization</text>
+<text x="905.0" y="92.5" font-size="12.5" fill="#8c6b45" font-weight="650" text-anchor="middle" >85.8</text>
+<text x="1069.1" y="204.7" font-size="13.5" fill="#1c1c1a" font-weight="620" text-anchor="start" >Precision</text>
+<text x="1069.1" y="221.7" font-size="12.5" fill="#8c6b45" font-weight="650" text-anchor="start" >85.4</text>
+<text x="1006.4" y="407.6" font-size="13.5" fill="#1c1c1a" font-weight="620" text-anchor="start" >Long-Horizon</text>
+<text x="1006.4" y="424.6" font-size="12.5" fill="#8c6b45" font-weight="650" text-anchor="start" >85.6</text>
+<text x="803.6" y="407.6" font-size="13.5" fill="#1c1c1a" font-weight="620" text-anchor="end" >Memory</text>
+<text x="803.6" y="424.6" font-size="12.5" fill="#8c6b45" font-weight="650" text-anchor="end" >100.0</text>
+<text x="740.9" y="204.7" font-size="13.5" fill="#1c1c1a" font-weight="620" text-anchor="end" >Open</text>
+<text x="740.9" y="221.7" font-size="12.5" fill="#8c6b45" font-weight="650" text-anchor="end" >81.3</text>
+<rect x="660.5" y="443" width="16" height="3.5" rx="1.5" fill="#8c6b45"/>
+<text x="682.5" y="448.0" font-size="12" fill="#1c1c1a" font-weight="650" text-anchor="start" >KnowinAgent-for-RoboDojo</text>
+<rect x="872.5" y="443" width="16" height="3.5" rx="1.5" fill="#5f7a99"/>
+<text x="894.5" y="448.0" font-size="12" fill="#3e3d39" font-weight="450" text-anchor="start" >Q0-Preview</text>
+<rect x="986.5" y="443" width="16" height="3.5" rx="1.5" fill="#7f9c86"/>
+<text x="1008.5" y="448.0" font-size="12" fill="#3e3d39" font-weight="450" text-anchor="start" >GO-3 Nano Preview</text>
+<rect x="787.5" y="465" width="16" height="3.5" rx="1.5" fill="#b08a8f"/>
+<text x="809.5" y="470.0" font-size="12" fill="#3e3d39" font-weight="450" text-anchor="start" >PyRUA-Lean</text>
+<rect x="901.5" y="465" width="16" height="3.5" rx="1.5" fill="#8e86ad"/>
+<text x="923.5" y="470.0" font-size="12" fill="#3e3d39" font-weight="450" text-anchor="start" >GPT-6-Astra</text>
+</svg>
